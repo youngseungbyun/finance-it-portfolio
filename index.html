@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youngseung Byun — Student Founder</title>
+  <meta name="description" content="Youngseung Byun is a student founder building Plain, a mission to make finance more plain and accessible for everyone." />
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <header class="nav" id="top">
+    <div class="nav-inner container">
+      <a href="#top" class="nav-brand">YB</a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#focus">Focus</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="eyebrow reveal">Student Founder</p>
+      <h1 class="hero-title reveal">
+        Youngseung Byun
+      </h1>
+      <p class="hero-tagline reveal">Making finance Plain.</p>
+      <p class="hero-desc reveal">
+        I'm building <strong>Plain</strong>, a mission to make complex finance easier to understand for everyone.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        <a href="#focus" class="btn btn-ghost">See My Focus</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <p class="section-label reveal">About</p>
+      <div class="glass-card about-card reveal">
+        <p>
+          I'm a student founder working on <strong>Plain</strong> — a mission to make finance more plain.
+          I believe finance shouldn't be intimidating, so I spend my time turning complex financial
+          concepts into something anyone can understand and act on with confidence.
+        </p>
+      </div>
+    </section>
+
+    <section id="focus" class="section container">
+      <p class="section-label reveal">Focus</p>
+      <div class="glass-card focus-card reveal">
+        <div class="focus-mark" aria-hidden="true">Plain</div>
+        <h2>Finance, made Plain.</h2>
+        <p>
+          Plain exists to close the gap between complicated finance and everyday people.
+          Through clear products and honest communication, I'm working to make financial
+          knowledge accessible, understandable, and genuinely useful.
+        </p>
+      </div>
+    </section>
+
+    <section id="interests" class="section container">
+      <p class="section-label reveal">Interests</p>
+      <div class="interests-grid">
+        <div class="glass-card interest-card reveal">
+          <span class="interest-icon" aria-hidden="true">📊</span>
+          <span class="interest-label">Corporate Research</span>
+        </div>
+        <div class="glass-card interest-card reveal">
+          <span class="interest-icon" aria-hidden="true">✈️</span>
+          <span class="interest-label">Traveling</span>
+        </div>
+        <div class="glass-card interest-card reveal">
+          <span class="interest-icon" aria-hidden="true">💪</span>
+          <span class="interest-label">Fitness</span>
+        </div>
+        <div class="glass-card interest-card reveal">
+          <span class="interest-icon" aria-hidden="true">⚽</span>
+          <span class="interest-label">Futsal</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <p class="section-label reveal">Contact</p>
+      <div class="glass-card contact-card reveal">
+        <h2>Let's connect.</h2>
+        <p class="contact-desc">Reach out anytime — I'm always open to a conversation.</p>
+
+        <div class="contact-reveal">
+          <button class="btn btn-primary" id="reveal-phone-btn">Show Phone Number</button>
+          <div class="contact-details" id="contact-details" hidden>
+            <a href="tel:+821023881943" class="contact-phone" id="contact-phone">010-2388-1943</a>
+            <button class="btn btn-ghost btn-small" id="copy-phone-btn" type="button">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>&copy; <span id="year"></span> Youngseung Byun. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
